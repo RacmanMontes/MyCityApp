@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">My City</string>
+
+    <string name="place_tagudin">My City</string>
+    <string name="place_tagudin_municipal">Town Hall</string>
+    <string name="place_tagudin_desc">The Tagudin Town Hall, located in the heart of Tagudin, Ilocos Sur, stands as a symbol of the municipality’s governance, history, and community spirit. This landmark serves as the central hub for local government operations, providing administrative services to residents while hosting public meetings, civic events, and official ceremonies. Architecturally, the town hall blends traditional Filipino design with modern functionality, reflecting the town’s rich cultural heritage and progressive outlook. Its welcoming façade and well-maintained interiors underscore the municipality’s commitment to transparency, efficiency, and community engagement. The Tagudin Town Hall is not just a center of governance—it is a gathering place where the local people come together to celebrate, collaborate, and shape the future of their vibrant town.</string>
+
+    <string name="place_church">St. Augustine Parish</string>
+    <string name="place_church_desc">One of the oldest churches in Ilocos Sur.The Saint Augustine Parish in Tagudin, Ilocos Sur, is a historic and spiritual landmark that has stood as a center of faith and community for generations. Dedicated to Saint Augustine, the church is known for its serene atmosphere, striking architecture, and beautifully maintained interiors that reflect the rich religious heritage of the region. Serving as the heart of Catholic life in the municipality, the parish hosts regular masses, religious celebrations, and community events, fostering unity and devotion among its parishioners. Its elegant façade, complemented by intricate details and a welcoming bell tower, makes the church not only a place of worship but also a cultural treasure for visitors and locals alike. Saint Augustine Parish embodies the enduring faith, history, and traditions of Tagudin, making it a must-visit landmark in the town.</string>
+
+    <string name="place_beach">Filmag</string>
+    <string name="place_beach_desc">Relax and enjoy the seaside view.FIMAG (Fishermen’s Integrated Marketing Association of Tagudin) is a community-based organization dedicated to supporting the livelihood and welfare of local fishermen in Tagudin, Ilocos Sur. FIMAG serves as a central hub for the marketing, distribution, and promotion of seafood products from the region, ensuring fair trade and sustainable practices. Beyond its economic role, the association also fosters cooperation, skill development, and innovation among its members, helping them improve productivity and strengthen their community ties. Through FIMAG, Tagudin’s rich fishing heritage and the dedication of its coastal communities are celebrated, making it a vital institution in the town’s social and economic landscape.</string>
+
+    <string name="place_ispsc">ISPSC Tagudin</string>
+    <string name="place_school_desc">Ilocos Sur Polytechnic State College (ISPSC) – Tagudin Campus is a premier educational institution in Tagudin, Ilocos Sur, committed to providing quality higher education and skills development to the local community. The campus offers a range of academic programs, technical courses, and professional training designed to equip students with the knowledge, expertise, and values needed to excel in their chosen fields. Beyond academics, ISPSC Tagudin fosters a culture of research, innovation, and civic engagement, preparing students to contribute meaningfully to society. With modern facilities, dedicated faculty, and a supportive learning environment, the Tagudin campus stands as a beacon of education, growth, and opportunity for the youth of the region.</string>
+
+    <string name="place_market">Yellow Market</string>
+    <string name="place_market_desc">The Tagudin Yellow Market is a vibrant and bustling marketplace located in the heart of Tagudin, Ilocos Sur. Known for its lively atmosphere, the market offers a wide variety of fresh produce, local delicacies, seafood, and artisanal goods, making it a hub of daily commerce and community interaction. Both locals and visitors flock to the market to experience authentic flavors, discover unique products, and engage with the friendly vendors who embody the town’s warm hospitality. The Tagudin Yellow Market is more than just a place to shop—it is a cultural landmark that reflects the rich traditions, daily life, and entrepreneurial spirit of the town.</string>
+
+
+
+
+    <string name="home_festival">Festivals</string>
+    <string name="home_festival_desc">Experience vibrant festivals that celebrate Tagudin’s traditions.</string>
+
+    <string name="category_attractions">Attractions</string>
+    <string name="category_food">Food</string>
+    <string name="category_events">Events</string>
+    <string name="category_history">History</string>
+    <string name="category_nature">Nature</string>
+
+    <!-- Events -->
+    <string name="event_guling">Guling-Guling Festival</string>
+    <string name="event_guling_date">Every February</string>
+    <string name="event_guling_location">Tagudin Town Plaza</string>
+
+    <string name="event_food_fest">Food Festival</string>
+    <string name="event_food_fest_date">May 15 - 20</string>
+    <string name="event_food_fest_location">Municipal Grounds</string>
+
+
+
+
+
+
+    <string name="pakbet">PinakBet</string>
+    <string name="eatery_pakbet_desc">Pinakbet is a classic Ilocano vegetable dish that beautifully captures the flavors of northern Philippines. Made with a medley of fresh vegetables such as squash, eggplant, string beans, okra, and bitter melon, it is traditionally flavored with bagoong (fermented shrimp paste), giving it a savory, umami-rich taste. Pinakbet is not only a healthy and hearty meal but also a symbol of Ilocano resourcefulness, using locally grown ingredients to create a dish that is both simple and deeply satisfying. Often enjoyed with rice and sometimes paired with grilled or fried meats, Pinakbet is a must-try dish that showcases the authentic taste of Tagudin and Ilocos Sur.</string>
+
+    <string name="longanisa">Longanisa</string>
+    <string name="eatery_longanisa_desc">Longganisa is a beloved Filipino sausage that takes on a distinct Ilocano flavor in Tagudin, Ilocos Sur. Typically made from ground pork mixed with garlic, local spices, and sometimes a hint of sugar, Tagudin’s longganisa comes in both sweet and garlicky varieties. Crispy when fried and bursting with flavor, it is commonly enjoyed for breakfast alongside sinangag (garlic fried rice) and a sunny-side-up egg. More than just a meal, longganisa represents the town’s culinary heritage and the skillful hands of local makers who preserve traditional recipes passed down through generations.</string>
+
+    <string name="empanada">Empanada</string>
+    <string name="eatery_empanada_desc">Empanada is a popular Ilocano snack and street food, well-loved in Tagudin for its crispy exterior and savory filling. Typically made from a thin dough stuffed with ingredients like ground meat, vegetables, and sometimes egg, the empanada is deep-fried or baked to golden perfection. Its crunchy texture and flavorful filling make it a satisfying treat for locals and visitors alike. More than just a snack, empanadas showcase Tagudin’s vibrant street food culture and the town’s knack for turning simple ingredients into a delicious, portable delight.</string>
+
+    <string name="dinaraan">Dinardaraan</string>
+    <string name="eatery_dinaraan_desc">Dinardaraan, also known as Ilocano blood stew, is a traditional delicacy of Tagudin that showcases the bold and savory flavors of Ilocano cuisine. Made from pork blood, innards, vinegar, garlic, and local spices, this hearty stew is rich in taste and deeply rooted in the region’s culinary traditions. Often served with rice, Dinardaraan is considered a comfort food and a testament to the resourcefulness and ingenuity of the Ilocano people, turning humble ingredients into a flavorful and satisfying dish.</string>
+
+    <string name="sanglaw">Sinanglaw</string>
+    <string name="eatery_sanglaw_desc">Sinanglaw is a hearty Ilocano soup that highlights the region’s rich culinary tradition. Made with beef or carabao innards, sometimes combined with meat, and simmered in a savory broth flavored with ginger, garlic, and local spices, Sinanglaw is both comforting and flavorful. Its slightly bitter yet aromatic taste makes it a unique dish that reflects the resourcefulness and bold flavors of Ilocano cuisine. Often enjoyed with steamed rice, Sinanglaw is a favorite among locals for breakfast or special gatherings, offering a true taste of Tagudin’s authentic culinary heritage.</string>
+
+
+
+    <string name="nav_home">Home</string>
+    <string name="nav_places">Places</string>
+    <string name="nav_eatery">Food</string>
+
+</resources>
